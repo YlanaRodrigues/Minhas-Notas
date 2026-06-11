@@ -1,0 +1,14 @@
+Realizei minha primeira atividade de cyber segurança usandos os seguintes comandos para Criptografar e descriptografar uma mensagem
+Criei o par de chaves pública e privada
+Gerei a pelo PGP KEY PAIR
+Copiei o Output
+Colei no bloco de notas
+Excluir o recipe
+Criei a PGP ENCRYPT
+Escrevir a mensagem no Output
+Copiei a chave pública e coloquei em encrypt
+Copiei a mensagem do output
+Exclui o recipe
+Criei a PGP Decrypt 
+Colei a mensagem criptografada em Input
+Coloquei a Chave privada no Decrypt
